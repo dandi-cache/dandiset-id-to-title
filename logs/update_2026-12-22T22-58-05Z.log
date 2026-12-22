@@ -1,0 +1,5 @@
+2026-12-22T22:58:05Z INFO Logging to /tmp/logs/update_2026-12-22T22-58-05Z.log.
+2026-12-22T22:58:05Z INFO Update dandiset-id-to-title (base directory /tmp).
+2026-12-22T22:58:07Z INFO Reading 1318 of 1318 Dandisets this run.
+2026-12-22T22:58:12Z INFO Progress: 1,318 of 1,318 candidates recorded (100.0%).
+2026-12-22T22:58:12Z INFO Wrote 1037 records to /tmp/derivatives/dandiset_id_to_title.zarr in 0.1 min (peak memory 147 MiB).
